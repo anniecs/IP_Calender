@@ -208,6 +208,21 @@ const assert = (condition, message) => {
     ['grade1', 'STEAM 原始進度表', 'g1-steam-homework-w11-20.pdf'],
     ['grade2', 'LA 原始進度表', 'g2-unit4-homework.pdf']
   ]) assert(unit4.activities.some(item => item.who === who && item.label === label && item.text.includes(file)), `${who} Unit 4 原始 PDF 連結缺少：${file}`);
+  const dec4Contact = unit4.subjects.find(item => item.date === '2026-12-04' && item.who === 'grade1' && item.subject === '聯絡本');
+  for (const task of ['複習「大黃本（四）」生字筆畫，注意筆畫順序','簽「大黃本」P39、P40','簽「國語②號本」第四課','依班級雲端進度表複習 LA']) {
+    assert(dec4Contact?.tasks.includes(task), `弟弟 12/4 聯絡本缺少：${task}`);
+  }
+  for (const [date,label,text] of [
+    ['2026-12-07','學藝營','不需繳費'],
+    ['2026-12-07','英文讀書心得','最後收件'],
+    ['2026-12-14','繳費','早餐費'],
+    ['2026-12-21','閱讀存摺','中文 40 本、英文 40 本'],
+    ['2026-12-22','校內活動','英文拼字'],
+    ['2026-12-23','校內活動','聖誕節活動'],
+    ['2027-01-07','生日會','1、2 月慶生會'],
+    ['2027-01-08','註冊','註冊繳費單'],
+    ['2027-01-20','休業式','10:30 放學']
+  ]) assert(unit4.activities.some(item => item.date === date && item.who === 'grade1' && item.label === label && item.text.includes(text)), `弟弟期末通知缺少：${date} ${text}`);
 
   const unit3DecemberChecks = {
     '2026-12-01': ['TB P200–P203', '2 words with a "y" suffix', '2 with an "ion" suffix'],

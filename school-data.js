@@ -1839,6 +1839,17 @@ window.SCHOOL_DATA = {
       "tasks": [
         "Final test."
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "who": "grade1",
+      "subject": "聯絡本",
+      "tasks": [
+        "複習「大黃本（四）」生字筆畫，注意筆畫順序",
+        "簽「大黃本」P39、P40",
+        "簽「國語②號本」第四課",
+        "依班級雲端進度表複習 LA"
+      ]
     }
   ],
   "activities": [
@@ -1979,6 +1990,78 @@ window.SCHOOL_DATA = {
       "who": "grade2",
       "label": "LA 原始進度表",
       "text": "Unit 4（12/8–1/13）｜<a href=\"assets/sources/2026-12/g2-unit4-homework.pdf\" target=\"_blank\" rel=\"noopener\">查看原始 PDF</a>"
+    },
+    {
+      "date": "2026-12-07",
+      "who": "grade1",
+      "label": "學藝營",
+      "text": "繳回一年級下學期週三學藝營選班單（不需繳費）"
+    },
+    {
+      "date": "2026-12-07",
+      "who": "grade1",
+      "label": "英文讀書心得",
+      "text": "英文 Book Report 本學期最後收件"
+    },
+    {
+      "date": "2026-12-14",
+      "who": "grade1",
+      "label": "繳費",
+      "text": "早餐費繳費"
+    },
+    {
+      "date": "2026-12-21",
+      "who": "grade1",
+      "label": "閱讀存摺",
+      "text": "繳交閱讀存摺認證：中文 40 本、英文 40 本"
+    },
+    {
+      "date": "2026-12-22",
+      "who": "grade1",
+      "label": "校內活動",
+      "text": "英文拼字"
+    },
+    {
+      "date": "2026-12-23",
+      "who": "grade1",
+      "label": "校內活動",
+      "text": "聖誕節活動"
+    },
+    {
+      "date": "2027-01-07",
+      "who": "grade1",
+      "label": "生日會",
+      "text": "1、2 月慶生會"
+    },
+    {
+      "date": "2027-01-08",
+      "who": "grade1",
+      "label": "註冊",
+      "text": "發下註冊繳費單"
+    },
+    {
+      "date": "2027-01-15",
+      "who": "grade1",
+      "label": "校內活動",
+      "text": "快樂時光"
+    },
+    {
+      "date": "2027-01-18",
+      "who": "grade1",
+      "label": "英文歌唱",
+      "text": "英文歌唱彩排"
+    },
+    {
+      "date": "2027-01-19",
+      "who": "grade1",
+      "label": "英文歌唱",
+      "text": "英文歌唱活動；發成績單"
+    },
+    {
+      "date": "2027-01-20",
+      "who": "grade1",
+      "label": "休業式",
+      "text": "休業式，10:30 放學"
     }
   ],
   "exams": [
