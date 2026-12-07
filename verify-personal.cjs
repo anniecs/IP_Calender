@@ -181,6 +181,34 @@ const assert = (condition, message) => {
     '2026-12-29': 'Finish project and do testing'
   })) assert((await page.locator(`td[data-date="${date}"][data-who="grade2"]`).innerText()).includes(detail), `哥哥 STEAM ${date} 缺少：${detail}`);
 
+  const unit4 = await page.evaluate(() => window.SCHOOL_DATA);
+  const expectedUnit4Subjects = [
+    ['2026-12-09', 'grade1', 'Language Arts', 'Review p.212-213, talk about how animals change.'],
+    ['2026-12-18', 'grade1', 'Language Arts', 'Reading homework 4.1.'],
+    ['2027-01-11', 'grade1', 'Language Arts', 'Prepare for final test tomorrow.'],
+    ['2026-12-03', 'grade1', 'STEAM', 'HOA：Light Experiment'],
+    ['2027-01-14', 'grade1', 'STEAM', 'Plants Give Ideas'],
+    ['2026-12-08', 'grade2', 'Language Arts', 'Video worksheet.'],
+    ['2026-12-18', 'grade2', 'Language Arts', 'Review for spelling quiz on 12/21 (TB 215, 217 and highlighted reading footnotes).'],
+    ['2027-01-13', 'grade2', 'Language Arts', 'Final test.']
+  ];
+  for (const [date, who, subject, task] of expectedUnit4Subjects) {
+    const item = unit4.subjects.find(entry => entry.date === date && entry.who === who && entry.subject === subject);
+    assert(item?.tasks.includes(task), `${who} ${subject} Unit 4 ${date} 缺少：${task}`);
+  }
+  for (const [date, who, text] of [
+    ['2026-12-17', 'grade1', 'LA Vocabulary Quiz 4.1：P215、P217'],
+    ['2026-12-30', 'grade1', 'LA Vocabulary Quiz 4.2：P257、P259'],
+    ['2027-01-12', 'grade1', 'LA Final Test'],
+    ['2026-12-21', 'grade2', 'LA Spelling Quiz：TB P215、P217 與標示閱讀註腳'],
+    ['2027-01-13', 'grade2', 'LA Final Test（Day 2）']
+  ]) assert(unit4.exams.some(exam => exam[0] === date && exam[1] === who && exam[2] === text), `${who} Unit 4 考試缺少：${date} ${text}`);
+  for (const [who, label, file] of [
+    ['grade1', 'LA 原始進度表', 'g1-unit4-homework-chart.pdf'],
+    ['grade1', 'STEAM 原始進度表', 'g1-steam-homework-w11-20.pdf'],
+    ['grade2', 'LA 原始進度表', 'g2-unit4-homework.pdf']
+  ]) assert(unit4.activities.some(item => item.who === who && item.label === label && item.text.includes(file)), `${who} Unit 4 原始 PDF 連結缺少：${file}`);
+
   const unit3DecemberChecks = {
     '2026-12-01': ['TB P200–P203', '2 words with a "y" suffix', '2 with an "ion" suffix'],
     '2026-12-03': ['Think and share：2 ways you can save water', 'LA Spelling Quiz：TB P177、P179 與標示單字'],

@@ -1287,6 +1287,558 @@ window.SCHOOL_DATA = {
       "tasks": [
         "課堂製作 Geometricity 立體城市專題，依設計圖完成模型。"
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "who": "grade1",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review p.212-213, talk about how animals change.",
+        "Sign Unit 3 quiz."
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "who": "grade1",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review p.214, read and retell the story.",
+        "Review p.215, use the science words and make sentences."
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "who": "grade1",
+      "subject": "Language Arts",
+      "tasks": [
+        "Read p.216 and the sentences on p.217.",
+        "Scholastic online."
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "who": "grade1",
+      "subject": "Language Arts",
+      "tasks": [
+        "Read and listen to the phonics on p.218-219."
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "who": "grade1",
+      "subject": "Language Arts",
+      "tasks": [
+        "Read p.220-245.",
+        "Study for the spelling activity tomorrow."
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "who": "grade1",
+      "subject": "Language Arts",
+      "tasks": [
+        "Read p.246-247.",
+        "Vocabulary quiz 4.1 tomorrow (p.215 and 217)."
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "who": "grade1",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review the meaning of the words in the text on p.248."
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "who": "grade1",
+      "subject": "Language Arts",
+      "tasks": [
+        "Read p.249-253.",
+        "Sign 4.1 vocabulary quiz.",
+        "Scholastic online.",
+        "Reading homework 4.1."
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "who": "grade1",
+      "subject": "Language Arts",
+      "tasks": [
+        "Read and discuss p.254 question.",
+        "Read p.255 grammar rules."
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "who": "grade1",
+      "subject": "Language Arts",
+      "tasks": [
+        "Read p.256 and p.257 on how insects grow."
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "who": "grade1",
+      "subject": "Language Arts",
+      "tasks": [
+        "No homework"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "who": "grade1",
+      "subject": "Language Arts",
+      "tasks": [
+        "Use p.258 to explain how an animal changes or grows.",
+        "Vocabulary p.259, read out loud.",
+        "Scholastic online."
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "who": "grade1",
+      "subject": "Language Arts",
+      "tasks": [
+        "No homework"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "who": "grade1",
+      "subject": "Language Arts",
+      "tasks": [
+        "Listen and read p.260-261 phonics."
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "who": "grade1",
+      "subject": "Language Arts",
+      "tasks": [
+        "Read p.262-273 science article.",
+        "Vocabulary quiz 4.2 tomorrow (p.257 and 259)."
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "who": "grade1",
+      "subject": "Language Arts",
+      "tasks": [
+        "Read p.274-275.",
+        "Reading homework 4.2."
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "who": "grade1",
+      "subject": "Language Arts",
+      "tasks": [
+        "Read the word clues on p.276.",
+        "Sign 4.2 vocabulary quiz.",
+        "Scholastic online."
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "who": "grade1",
+      "subject": "Language Arts",
+      "tasks": [
+        "No homework"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "who": "grade1",
+      "subject": "Language Arts",
+      "tasks": [
+        "Read p.277-279 “poem” and reread the “science article.”"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "who": "grade1",
+      "subject": "Language Arts",
+      "tasks": [
+        "Study grammar on p.281."
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "who": "grade1",
+      "subject": "Language Arts",
+      "tasks": [
+        "Practice telling the story you wrote in class."
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "who": "grade1",
+      "subject": "Language Arts",
+      "tasks": [
+        "Prepare for oral project."
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "who": "grade1",
+      "subject": "Language Arts",
+      "tasks": [
+        "Study for the final test."
+      ]
+    },
+    {
+      "date": "2027-01-11",
+      "who": "grade1",
+      "subject": "Language Arts",
+      "tasks": [
+        "Prepare for final test tomorrow."
+      ]
+    },
+    {
+      "date": "2027-01-12",
+      "who": "grade1",
+      "subject": "Language Arts",
+      "tasks": [
+        "No homework"
+      ]
+    },
+    {
+      "date": "2026-11-12",
+      "who": "grade1",
+      "subject": "STEAM",
+      "tasks": [
+        "U2 Sound｜How Can We Communicate with Sound?：Lesson Check"
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "who": "grade1",
+      "subject": "STEAM",
+      "tasks": [
+        "U2 Sound：Unit Review"
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "who": "grade1",
+      "subject": "STEAM",
+      "tasks": [
+        "U2 Sound：Unit Review"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "who": "grade1",
+      "subject": "STEAM",
+      "tasks": [
+        "U3 Light Lesson 1｜How Does Light Help Us See?",
+        "Let There Be Light",
+        "See in the Dark",
+        "Take It Further",
+        "HOA：Light Experiment"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "who": "grade1",
+      "subject": "STEAM",
+      "tasks": [
+        "U3 Light Lesson 2｜How Do Materials Block Light?",
+        "How Much Light?",
+        "Shadows",
+        "Lesson Check",
+        "HOA：Mini Projector"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "who": "grade1",
+      "subject": "STEAM",
+      "tasks": [
+        "U3 Light Lesson 3｜How Does Light Travel?",
+        "Straight On",
+        "A New Direction",
+        "Communicate with Light"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "who": "grade1",
+      "subject": "STEAM",
+      "tasks": [
+        "Project Making：Light Pattern Box",
+        "How Does Light Travel?：Lesson Check"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "who": "grade1",
+      "subject": "STEAM",
+      "tasks": [
+        "U3 Light：Unit Review"
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "who": "grade1",
+      "subject": "STEAM",
+      "tasks": [
+        "U4 Plant and Animal Structures Lesson 1",
+        "Engineer It — What Parts Help Plants Live?",
+        "Plant Parts",
+        "Shape Up",
+        "Looking to Nature"
+      ]
+    },
+    {
+      "date": "2027-01-14",
+      "who": "grade1",
+      "subject": "STEAM",
+      "tasks": [
+        "U4 Plant and Animal Structures Lesson 1",
+        "Plants Give Ideas",
+        "Lesson Check"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "who": "grade2",
+      "subject": "Language Arts",
+      "tasks": [
+        "Video worksheet.",
+        "Helping Hand worksheet."
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "who": "grade2",
+      "subject": "Language Arts",
+      "tasks": [
+        "Sing TB 214.",
+        "Memorize TB 215 key words.",
+        "Helping Hand worksheet."
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "who": "grade2",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review TB 216.",
+        "Memorize TB 217 vocabulary.",
+        "Helping Hand worksheet."
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "who": "grade2",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review TB 218-221.",
+        "Reading strategy worksheet.",
+        "Scholastic reading.",
+        "Helping Hand worksheet."
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "who": "grade2",
+      "subject": "Language Arts",
+      "tasks": [
+        "Reread TB 222-235.",
+        "Memorize highlighted footnotes.",
+        "Helping Hand worksheet."
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "who": "grade2",
+      "subject": "Language Arts",
+      "tasks": [
+        "Base Camp."
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "who": "grade2",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review TB 236-237.",
+        "Read PB 4.4 and 4.8 with proper expression.",
+        "Helping Hand worksheet."
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "who": "grade2",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review TB 238-241.",
+        "Suffixes worksheet.",
+        "Helping Hand worksheet."
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "who": "grade2",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review TB 242-243.",
+        "Review for spelling quiz on 12/21 (TB 215, 217 and highlighted reading footnotes).",
+        "Scholastic reading."
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "who": "grade2",
+      "subject": "Language Arts",
+      "tasks": [
+        "Return Helping Hand worksheet on 12/22.",
+        "Review Unit 4 Part 1 ALL."
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "who": "grade2",
+      "subject": "Language Arts",
+      "tasks": [
+        "Preview TB 245 vocabulary."
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "who": "grade2",
+      "subject": "Language Arts",
+      "tasks": [
+        "School Christmas Activity."
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "who": "grade2",
+      "subject": "Language Arts",
+      "tasks": [
+        "Sing TB 244.",
+        "Memorize TB 245 key words."
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "who": "grade2",
+      "subject": "Language Arts",
+      "tasks": [
+        "No School"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "who": "grade2",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review TB 246.",
+        "Preview TB 247 vocabulary."
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "who": "grade2",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review TB 248-249：What other connections can you make?",
+        "Memorize TB 247 vocabulary."
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "who": "grade2",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review TB 250-251."
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "who": "grade2",
+      "subject": "Language Arts",
+      "tasks": [
+        "Grammar/Synonym worksheet.",
+        "Review TB 266 and 273."
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "who": "grade2",
+      "subject": "Language Arts",
+      "tasks": [
+        "No School"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "who": "grade2",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review TB 252-263.",
+        "Memorize highlighted footnotes."
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "who": "grade2",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review for spelling quiz on 1/6.",
+        "Review TB 264-265."
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "who": "grade2",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review for test."
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "who": "grade2",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review for test."
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "who": "grade2",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review for test."
+      ]
+    },
+    {
+      "date": "2027-01-11",
+      "who": "grade2",
+      "subject": "Language Arts",
+      "tasks": [
+        "Review for test."
+      ]
+    },
+    {
+      "date": "2027-01-12",
+      "who": "grade2",
+      "subject": "Language Arts",
+      "tasks": [
+        "Final test."
+      ]
+    },
+    {
+      "date": "2027-01-13",
+      "who": "grade2",
+      "subject": "Language Arts",
+      "tasks": [
+        "Final test."
+      ]
     }
   ],
   "activities": [
@@ -1409,6 +1961,24 @@ window.SCHOOL_DATA = {
       "who": "grade2",
       "label": "田園教學",
       "text": "田園教學－佑昇馬場"
+    },
+    {
+      "date": "2026-12-09",
+      "who": "grade1",
+      "label": "LA 原始進度表",
+      "text": "Unit 4（12/9–1/12）｜<a href=\"assets/sources/2026-12/g1-unit4-homework-chart.pdf\" target=\"_blank\" rel=\"noopener\">查看原始 PDF</a>"
+    },
+    {
+      "date": "2026-11-12",
+      "who": "grade1",
+      "label": "STEAM 原始進度表",
+      "text": "第 11–20 週（11/12–1/14）｜<a href=\"assets/sources/2026-12/g1-steam-homework-w11-20.pdf\" target=\"_blank\" rel=\"noopener\">查看原始 PDF</a>"
+    },
+    {
+      "date": "2026-12-08",
+      "who": "grade2",
+      "label": "LA 原始進度表",
+      "text": "Unit 4（12/8–1/13）｜<a href=\"assets/sources/2026-12/g2-unit4-homework.pdf\" target=\"_blank\" rel=\"noopener\">查看原始 PDF</a>"
     }
   ],
   "exams": [
@@ -1511,6 +2081,46 @@ window.SCHOOL_DATA = {
       "2026-12-07",
       "grade2",
       "LA Unit 3 Quiz"
+    ],
+    [
+      "2026-12-16",
+      "grade1",
+      "LA Spelling Activity"
+    ],
+    [
+      "2026-12-17",
+      "grade1",
+      "LA Vocabulary Quiz 4.1：P215、P217"
+    ],
+    [
+      "2026-12-30",
+      "grade1",
+      "LA Vocabulary Quiz 4.2：P257、P259"
+    ],
+    [
+      "2027-01-12",
+      "grade1",
+      "LA Final Test"
+    ],
+    [
+      "2026-12-21",
+      "grade2",
+      "LA Spelling Quiz：TB P215、P217 與標示閱讀註腳"
+    ],
+    [
+      "2027-01-06",
+      "grade2",
+      "LA Spelling Quiz"
+    ],
+    [
+      "2027-01-12",
+      "grade2",
+      "LA Final Test（Day 1）"
+    ],
+    [
+      "2027-01-13",
+      "grade2",
+      "LA Final Test（Day 2）"
     ]
   ],
   "examScopes": [
